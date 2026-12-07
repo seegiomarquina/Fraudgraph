@@ -120,4 +120,4 @@ Skills: Python | Machine Learning | Graph Analytics | SQL | Data Science
 
 ---
 
-**Project 25 — Data Science Portfolio Series**
+**Unleash the unlimit**
